@@ -68,7 +68,7 @@ A production-grade hotel booking backend solving real engineering problems — r
 </td>
 <td width="50%" valign="top">
 
-### 🔗 [ProNet](https://github.com/ShivamNayak-dev/ProNet)
+### 🔗 [ProNet](https://github.com/ShivamNayak-dev/pronet-microservices-backend)
 **Scalable Professional Networking Backend**
 
 A full microservices system inspired by LinkedIn — 7 independent services, each owning its own database.
