@@ -48,7 +48,7 @@ public class ShivamNayak {
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ [HotelCore](https://github.com/ShivamNayak-dev/HotelCore)
+### ⚡ [HotelCore]([https://github.com/ShivamNayak-dev/HotelCore](https://github.com/ShivamNayak-dev/hotel-booking-Management-system))
 **Concurrent Hotel Booking Engine**
 
 A production-grade hotel booking backend solving real engineering problems — race conditions, dynamic pricing, and fraud-safe payments.
